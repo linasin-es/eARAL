@@ -1,0 +1,27 @@
+{
+  "id": "./index.html",
+  "name": "e-ARAL Hub — Linasin Elementary School",
+  "short_name": "e-ARAL Hub",
+  "description": "Adaptive Reading, Arithmetic, and Learning — self-paced literacy and numeracy activities for Kindergarten to Grade 6.",
+  "lang": "fil",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f8fd",
+  "theme_color": "#062c84",
+  "icons": [
+    {
+      "src": "./earal-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./earal-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

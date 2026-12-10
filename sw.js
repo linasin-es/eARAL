@@ -1,5 +1,5 @@
 /* e-ARAL Hub: offline cache for GitHub Pages (PWA v16). */
-const EARAL_CACHE = 'e-aral-hub-pwa-v17-20261210';
+const EARAL_CACHE = 'e-aral-hub-pwa-v18-20261210';
 const EARAL_FILES = [
   "./",
   "./index.html",
@@ -46,6 +46,7 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
  const request = event.request;
  if(request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
+ if (/\/(teacher\.html|teacher-content\.enc\.json|teacher-portal\.js)$/.test(new URL(request.url).pathname)) return;
  event.respondWith(fetch(request).then(response => {
    if(response.ok){
      const copy=response.clone();
