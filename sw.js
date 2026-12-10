@@ -1,5 +1,5 @@
 /* e-ARAL Hub: offline cache for GitHub Pages (PWA v20 — encrypted teacher offline support). */
-const EARAL_CACHE = 'e-aral-hub-pwa-v21-philiri-offline-20261210';
+const EARAL_CACHE = 'e-aral-hub-pwa-v22-gst-upload-20261210';
 const EARAL_FILES = [
   "./",
   "./index.html",
