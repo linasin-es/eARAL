@@ -1,8 +1,14 @@
 /* e-ARAL Hub: offline cache for GitHub Pages (PWA v20 — encrypted teacher offline support). */
-const EARAL_CACHE = 'e-aral-hub-pwa-v23-rma-complete-20261210';
+const EARAL_CACHE = 'e-aral-hub-pwa-v24-adaptive-practice-20261210';
 const EARAL_FILES = [
   "./",
   "./index.html",
+  "./practice.html",
+  "./practice.css",
+  "./practice-bank.js",
+  "./practice.js",
+  "./practice-coordinator.html",
+  "./practice-coordinator.js",
   "./reading-learner.html",
   "./teacher.html",
   "./teacher-portal.js",

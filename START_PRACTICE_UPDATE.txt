@@ -1,0 +1,24 @@
+E-ARAL | ADAPTIVE PRACTICE & ENRICHMENT
+Linasin Elementary School · GitHub update
+
+INSTALL / UPDATE
+1. Extract this ZIP. Upload the 9 web files at the ROOT of your existing E-ARAL GitHub repository, replacing same-named files. This TXT is instructions only; no need to upload it.
+2. Commit changes. Open the GitHub Pages website online; refresh after the new service worker has installed. Do not delete other files. Keep previous audio, assessment modules, dashboard data and encrypted files unchanged.
+3. From Home, choose Adaptive Practice & Enrichment. Use DEMO for a fictional learner, or import a teacher-issued Learning Passport.
+
+PRACTICE COVERAGE
+Kinder through Grade 6: Filipino/Tagalog Reading (Grade 1 Tagalog); English Reading for Grades 3–6; Mathematics for Kinder through Grade 6. Six instructional practice bands per pathway, 5 mastery activities + 5 separately unlocked games per band. Items are generated from original word, story and math banks; there are 540 activity slots and 540 game slots across 18 grade/subject/language paths. A typical round has 5 items; speed games have 8. Each round needs >=80% to unlock the next. Games use the same threshold but are optional for progression to the next activity/level. Early intervention uses simpler reading materials. The advanced band supports enrichment, not automatic official reclassification.
+
+TEACHER / HOME WORKFLOW
+1. Sign in to Teacher Portal using the existing shared password. Open Adaptive Practice Coordinator. It is a local tool, not a database-authenticated screen; only load private data on a school-approved device.
+2. Export EARAL_AssessmentRecords from Microsoft Lists to CSV, NOT EARAL_SchoolSummary. Import the CSV locally in the coordinator. Select SY, grade and learner code, then Load available assessment labels. Confirm the recommended practice starting bands. For Kinder or unfamiliar labels, add a manual practice path. Phil-IRI GST is a screening result, not a final individual oral reading profile; teacher must confirm placement.
+3. Download an individual Learning Passport. Alternatively use Download grade batch passports for a private ZIP of individual files based on latest recognized labels. Review before distributing. Privately send only each learner's own JSON to their household. Never publish the ZIP, CSV or individual records to GitHub. At home import the Learning Passport into practice.html. No learner email, LRN or Microsoft account required. Imported labels are a snapshot; reissue when new official assessment records are available.
+4. Complete activities and games. Save progress in the same browser. To transfer devices, download the progress passport and restore on the second device. Export regularly: local browser data can be deleted. On shared devices, use school-approved separate browser profiles and keep codes private.
+5. Download practice progress and send privately. If using OneDrive, create a SEPARATE approved practice receiving folder (e.g. 08_PracticeProgress), obtain an upload-only File Request link, and paste it in Send progress to teacher. Do not use 02_TeacherSubmissions or 07_GST_TabletResults. Manual file selection and teacher review required. Request links are not identity verification.
+6. In Practice Coordinator, import collected progress files (multiple), review merged counts and export PRIVATE CSV / backup. The CSV can be used in a separate EARAL_PracticeProgress list; central publishing/upsert is not automatic. Existing assessment records and official summary are unchanged. No practice scores should overwrite official assessments. Self-reported practice can be altered and is not an official score.
+
+AUDIO AND OFFLINE
+Requires initial online load and successful cache installation. Device speech synthesis uses matching Tagalog/Filipino or English voices only; local voices preferred. Availability varies, including offline. If no matching audio exists, the visual fallback is provided; no claim of auditory mastery. Teachers can upload matching audio clips for reuse in the same browser. Optional repeat-after-audio mic recording/playback stays in the current session; no cloud recording or AI pronunciation score. Listening, fluency and oral reading should be checked by an adult/teacher. Audio uploads are local to each device. No real-time central sync, auto upload, or public learner-level results.
+
+VALIDATION
+All generated practice slots tested for valid options and correct keys across multiple generated rounds. Browser UI tested with injected HTML/JS and simulated browser storage: mastery lock, assignment import, CSV label mapping and repeated progress merge. Live network/real device service worker, OneDrive and audio playback require local testing. Confirm instructional alignment and difficulty with school reading and numeracy coordinators before implementation. Official assessment questions and scoring files remain unchanged.
