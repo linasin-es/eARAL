@@ -1,11 +1,32 @@
 <!doctype html>
-<html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#062c84"><meta name="description" content="e-ARAL Hub — Adaptive Reading, Arithmetic, and Learning. Self-paced reading and numeracy practice for Kindergarten to Grade 6, Linasin Elementary School."><title>e-ARAL Hub | Linasin Elementary School</title><link rel="icon" type="image/png" href="linasin-es-logo.png"><link rel="stylesheet" href="style.css"></head><body>
+<html lang="fil"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#062c84"><meta name="description" content="e-ARAL Hub — Adaptive Reading, Arithmetic, and Learning. Self-paced reading and numeracy practice for Kindergarten to Grade 6, Linasin Elementary School."><title>e-ARAL Hub | Linasin Elementary School</title><link rel="icon" type="image/png" href="linasin-es-logo.png"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="earal-icon-192.png"><link rel="stylesheet" href="style.css"><style>
+.offline-install{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:linear-gradient(110deg,#eaf7ff,#f2fbf3);border:1px solid #c9dfec;border-radius:16px;padding:14px 18px;margin:16px 0 6px}
+.offline-install strong{display:block;font-size:17px;color:#163e75}.offline-install small{display:block;color:#536f82;font-size:12px;margin-top:3px;line-height:1.45}
+.offline-install .install-btn{border:0;border-radius:12px;background:#0c5795;color:white;padding:13px 18px;font-size:15px;font-weight:800;cursor:pointer;min-width:172px}
+.offline-install .install-btn:hover{background:#084477}.install-guide{margin:7px 0 14px;background:#fff;border:1px solid #dce7f0;border-radius:12px;padding:14px 18px;line-height:1.55;color:#385773;font-size:14px}
+.install-guide[hidden]{display:none!important}.install-guide summary{font-weight:800;cursor:pointer;color:#173c6b}
+@media(max-width:560px){.offline-install{padding:14px}.offline-install .install-btn{width:100%}}
+@media print{.offline-install,.install-guide{display:none!important}}
+</style></head><body>
 <header class="top"><div class="nav"><a href="index.html" class="school-brand" aria-label="e-ARAL Hub — Home"><img src="linasin-es-logo.png" alt="Logo ng Linasin Elementary School" class="school-seal"><span class="brand-copy"><span class="school-name">LINASIN ELEMENTARY SCHOOL</span><strong class="brand-title"><span class="brand-e">e-</span>ARAL <span class="brand-hub">Hub</span></strong><span class="brand-tagline">Adaptive Reading, Arithmetic, and Learning</span></span></a><span class="tag top-tag">READING • MATH</span></div></header>
 <main class="wrap">
 <section class="welcome"><div><span class="eyebrow">ADAPTIVE READING, ARITHMETIC, AND LEARNING</span><h1>Handang matuto? 🌟</h1><p>Piliin ang baitang, sagutan ang interactive practice check, at magpatuloy sa mga aralin sa sariling bilis. May printable worksheets din.</p></div><div class="learning-chips"><span>📖 Reading</span><span>🔢 Mathematics</span><span>🏅 Mastery Challenges</span></div></section>
-<h2 class="section-title">🎒 Piliin ang iyong gawain</h2>
+<section class="offline-install" aria-label="I-install para magamit offline">
+  <div><strong>📲 e-ARAL Hub sa iyong device</strong><small>I-install at magpraktis kahit walang internet matapos ma-download ang mga aralin.</small></div>
+  <button class="install-btn" id="install-earal" type="button">⬇️ Install App</button>
+</section>
+<details class="install-guide" id="install-help" hidden>
+  <summary>Paano i-install ang e-ARAL Hub?</summary>
+  <p><strong>Android (Chrome):</strong> I-tap ang ⋮ menu → <em>Install app</em> o <em>Add to Home screen</em>.</p>
+  <p><strong>iPhone (Safari):</strong> I-tap ang Share → <em>Add to Home Screen</em>.</p>
+  <p><strong>Computer (Chrome/Edge):</strong> Piliin ang Install icon sa address bar o ang Install option sa browser menu.</p>
+  <p class="mini">Kailangan munang buksan ang website online habang nakukumpleto ang offline files. Ang scores ay nasa device pa rin.</p>
+</details>
+<h2 class="section-title">🎒 Learner Portal · Piliin ang iyong gawain</h2>
 <section class="hub-grid-nine" aria-label="Siyam na pagpipilian: Kinder hanggang Grade 6 at dalawang Window Card" id="hub-nine"></section>
-<p class="footer">e-ARAL Hub • Linasin Elementary School · Matuto, magsanay, at subaybayan ang iyong pag-unlad.</p>
+<section class="offline-install"><div><strong>📖 Karagdagang Filipino Reading Practice</strong><small>Grade 1 · Audio-ready · Reading Growth Passport (practice lamang)</small></div><a class="install-btn" href="reading-learner.html" style="text-align:center;text-decoration:none">Buksan</a></section>
+<section class="offline-install"><div><strong>📤 Ipadala ang practice records sa guro</strong><small>Gamitin ang permanent E-ARAL learner code, hindi LRN o buong pangalan. I-download ang passport at ipadala sa teacher sa approved private channel.</small></div><button class="install-btn" onclick="document.getElementById('passport-help').hidden=false">Export Passport</button></section><section class="install-guide" id="passport-help" hidden><label for="passport-code">Learner code</label> <input id="passport-code" class="input" autocomplete="off" placeholder="LES-..."> <label for="passport-sy">School year ng practice</label> <input id="passport-sy" class="input" value="2026-2027"><button class="btn teal" onclick="exportHubPassport()">Download practice JSON</button><p id="passport-status" role="status"></p></section>
+<section class="offline-install" style="background:#f1f4f8"><div><strong>🔒 Teacher &amp; School Admin Portal</strong><small>CRLA · Phil-IRI · RMA · Learner Data Bank. Staff tools are distributed separately to authorized school personnel. No assessment keys or learner masterlists are hosted here.</small></div><button class="install-btn" onclick="document.getElementById('staff-help').hidden=false">Staff access</button></section><section id="staff-help" class="install-guide" hidden>Open the privately distributed <b>E-ARAL Staff</b> folder on your authorized school computer. Start the local portal using the supplied launcher. Contact the school ICT coordinator for a copy. This public page has no staff login or database.</section><p class="footer">e-ARAL Hub • Linasin Elementary School · Matuto, magsanay, at subaybayan ang iyong pag-unlad.</p>
 </main><script src="lessons.js"></script><script>
 const icons=['🧸','🌈','🎒','🌻','🚀','🌿','🏆'];
 function gradeCard(g){
@@ -19,5 +40,37 @@ function windowCard(level){
  return `<a class="gcard window-tile window-l${level}" href="window${level}.html"><span class="emoji">${level===1?'⚡':'🧠'}</span><h3>Window Card ${level}</h3><p>${desc}<br>100 items bawat operation · ${mins} min</p><span class="tag">${level===2?'80/100 sa kaparehong Level 1 operation':'Simulan ang 100-item drill'}</span></a>`;
 }
 document.getElementById('hub-nine').innerHTML=[...Array.from({length:7},(_,g)=>gradeCard(g)),windowCard(1),windowCard(2)].join('');
-if('serviceWorker' in navigator && location.protocol==='https:')navigator.serviceWorker.register('./sw.js').catch(()=>{});
+
+
+// Installable Progressive Web App: GitHub Pages requires manifest.webmanifest and sw.js.
+let earalInstallPrompt=null;
+const earalInstallButton=document.getElementById('install-earal');
+const earalInstallHelp=document.getElementById('install-help');
+window.addEventListener('beforeinstallprompt',event=>{
+ event.preventDefault(); earalInstallPrompt=event;
+ earalInstallButton.textContent='⬇️ Install e-ARAL Hub';
+});
+window.addEventListener('appinstalled',()=>{
+ earalInstallPrompt=null;
+ earalInstallButton.textContent='✓ Naka-install na';
+ earalInstallButton.disabled=true;
+ earalInstallHelp.hidden=true;
+});
+const earalStandalone=window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true;
+if(earalStandalone){earalInstallButton.textContent='✓ Naka-install na';earalInstallButton.disabled=true;}
+earalInstallButton.addEventListener('click', async ()=>{
+ if(earalInstallPrompt){
+   const event=earalInstallPrompt;earalInstallPrompt=null;
+   await event.prompt();
+   const result=await event.userChoice;
+   if(result.outcome!=='accepted'){earalInstallHelp.hidden=false;earalInstallHelp.open=true;}
+ } else {
+   earalInstallHelp.hidden=false; earalInstallHelp.open=true;
+   earalInstallHelp.scrollIntoView({behavior:'smooth',block:'nearest'});
+ }
+});
+if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost')){
+ navigator.serviceWorker.register('./sw.js',{scope:'./'}).catch(()=>{});
+}
+function exportHubPassport(){const code=document.getElementById('passport-code').value.trim(),sy=document.getElementById('passport-sy').value.trim(),status=document.getElementById('passport-status');if(!/^LES-[A-Z0-9-]+$/i.test(code)||!/^20\d{2}-20\d{2}$/.test(sy)||+sy.slice(5)!==+sy.slice(0,4)+1){status.textContent='Enter your assigned LES code and valid school year.';return;}const history=[];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i),m=k.match(/^bb-v9:(\d+):([^:]+):(.+)$/);if(m&&m[3].trim().toLowerCase()===code.toLowerCase()){const data=JSON.parse(localStorage.getItem(k));for(const h of data.history||[])history.push({grade:+m[1],track:m[2],activity:h.kind,id:h.id,date:h.at,score:h.score,total:h.total});}}const wc=JSON.parse(localStorage.getItem('e-aral-v15-window-progress')||'{}')[code.toLowerCase()]||{};for(const [key,r] of Object.entries(wc))for(const h of r.attempts||[])history.push({grade:null,track:'window-card',activity:key,date:h.date,score:h.score,total:h.total||100});}catch(e){status.textContent='Cannot read saved progress: '+e.message;return;}if(!history.length){status.textContent='No saved activities for this code on this device.';return;}const url=URL.createObjectURL(new Blob([JSON.stringify({format:'earal-hub-practice-v1',code:code.toUpperCase(),schoolYear:sy,history},null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='E-ARAL-practice.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);status.textContent=history.length+' practice records exported. Send privately to your teacher.';}
 </script></body></html>
