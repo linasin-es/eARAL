@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LES Digital Classroom</title><style>
+:root{--navy:#14354a;--teal:#087b77;--ink:#183341;--muted:#526b77;--line:#d7e4e8;--bg:#f0f5f6}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,Arial,sans-serif}header{background:var(--navy);color:white;border-bottom:5px solid #e5b54a}header .wrap,main{max-width:1100px;margin:auto;padding:22px 18px}header small{letter-spacing:.12em;color:#b4e7e1;font-weight:700}h1{font-size:clamp(29px,5vw,46px);line-height:1.1;margin:8px 0}h2{font-size:22px;margin:0 0 10px}h3{font-size:20px;margin:0 0 5px}p{margin:0 0 12px}header p{color:#d9eeef}a{color:#086c67}header a{color:white}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;margin:0 0 16px}.eyebrow{font-size:12px;letter-spacing:.1em;font-weight:800;color:var(--teal);text-transform:uppercase}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}.tabs button, .linkbtn{font:inherit;font-weight:700;min-height:44px;border:1px solid #c3d6dc;border-radius:10px;padding:10px 15px;background:#eef5f6;color:var(--navy);cursor:pointer}.tabs button[aria-pressed=true],.linkbtn{background:var(--teal);color:white;border-color:var(--teal)}.linkbtn{display:inline-block;text-decoration:none}.tabs button:focus-visible,a:focus-visible{outline:3px solid #e5b54a;outline-offset:3px}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}.muted{color:var(--muted);font-size:14px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;align-items:flex-start}.card .linkbtn{margin-top:auto}.chips{display:flex;flex-wrap:wrap;gap:5px;margin:9px 0 12px}.chip{font-size:12px;background:#e8f3f2;color:#155d59;padding:4px 8px;border-radius:6px;font-weight:650}.empty{padding:24px;border:1px dashed #b4c9ce;border-radius:12px;background:#f7fafb}.notice{background:#fff8e8;border-left:4px solid #e5b54a;padding:12px;margin:12px 0}.filter{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}.filter label{display:grid;gap:4px;font-weight:700;font-size:13px;flex:1;min-width:135px}select{font:inherit;border:1px solid #b9ced3;border-radius:8px;padding:10px;background:white;color:var(--ink)}footer{font-size:13px;color:var(--muted);margin:12px 0 30px}@media(max-width:600px){header .wrap,main{padding:15px 12px}.panel{padding:15px}.tabs button{flex:1}.row{align-items:flex-start}.card{padding:14px}}
+</style></head><body><header><div class="wrap"><small>LINASIN ELEMENTARY SCHOOL · 106949</small><h1>LES Digital Classroom</h1><p>Learn in class. Continue at home. Grow every day.</p><a href="index.html">← Back to E-ARAL Hub · Adaptive learning and assessment</a></div></header><main><section class="panel"><div class="eyebrow">Classroom learning resources</div><h2>Choose your class</h2><div id="grades" class="tabs" role="group" aria-label="Grade"></div><div id="sections" class="tabs" role="group" aria-label="Section"></div><div class="filter"><label>Term<select id="term"></select></label><label>Learning area<select id="subject"></select></label></div></section><section><div class="row"><h2 id="heading"></h2><span class="muted" id="count" aria-live="polite"></span></div><div id="cards" class="cards"></div></section><section class="panel" style="margin-top:18px"><h2>For teachers</h2><p>Prepare lesson-aligned interactive or printable activities for your section. Submit the reviewed HTML file and its grade, section, term, week and learning area to the school ICT coordinator for publishing.</p><p class="muted">This is a resource directory, not a teacher login or learning management system. Activities keep their original local saving and export functions. Submit learner outputs privately to the teacher; do not upload student records, answer files or restricted tests to the public repository.</p></section><footer>School-developed supplementary learning resources · Subject to teacher review and approval.</footer></main><script>
+window.LES_SECTIONS = [
+  [
+    "Kinder Magalang",
+    "Kinder Malambing"
+  ],
+  [
+    "1-Masayahin SSES",
+    "1-Masinop"
+  ],
+  [
+    "2-Mabait SSES",
+    "2-Matatag"
+  ],
+  [
+    "3-Masipag SSES",
+    "3-Masikap"
+  ],
+  [
+    "4-Matapat SSES",
+    "4-Mapitagan"
+  ],
+  [
+    "5-Makatao SSES",
+    "5-Makabayan"
+  ],
+  [
+    "6-Mabuti SSES",
+    "6-Matulungin",
+    "6-Mapagmahal"
+  ]
+];
+window.LES_RESOURCES = [
+  {
+    "grade": 2,
+    "sections": [
+      "2-Mabait SSES"
+    ],
+    "title": "Grade 2 · Term 2",
+    "term": "Term 2",
+    "subjects": [
+      "GMRC",
+      "Makabansa",
+      "Filipino",
+      "English",
+      "Mathematics"
+    ],
+    "detail": "Weeks 1–10 · 66 interactive worksheets · Original worksheets available for printing",
+    "path": "classroom-grade2-sses-term2.html",
+    "note": "SSES placement based on the complete-week file described by the school; confirm with the teacher."
+  },
+  {
+    "grade": 2,
+    "sections": [
+      "2-Matatag"
+    ],
+    "title": "Grade 2 · Term 3",
+    "term": "Term 3",
+    "subjects": [
+      "English",
+      "Filipino"
+    ],
+    "detail": "Week 1 English · Week 4 Filipino · Week 5 English · Interactive and printable",
+    "path": "classroom-grade2-regular-term3.html",
+    "note": "Regular section placement inferred from the partial-week file; confirm with the teacher."
+  },
+  {
+    "grade": 6,
+    "sections": [],
+    "title": "Filipino 6 · Learning Activities",
+    "term": "Not specified",
+    "subjects": [
+      "Filipino"
+    ],
+    "detail": "7 activities · 65 questions · Contextual meanings, sayings, multimedia, reality and fantasy",
+    "path": "classroom-grade6-filipino.html",
+    "note": "Shared Grade 6 resource · exact section and term not yet confirmed."
+  }
+];
+
+</script><script>
+const S=window.LES_SECTIONS,R=window.LES_RESOURCES;let g=2,section=S[g][0];const $=id=>document.getElementById(id);function b(label,active,fn){let x=document.createElement('button');x.type='button';x.textContent=label;x.setAttribute('aria-pressed',String(active));x.onclick=fn;return x}function relevant(){return R.filter(r=>r.grade===g&&(!r.sections.length||r.sections.includes(section)))}function options(el,values,all){el.replaceChildren(new Option(all,''),...values.map(v=>new Option(v,v)))}function filters(){let a=relevant();options($('term'),[...new Set(a.map(r=>r.term))],'All terms');options($('subject'),[...new Set(a.flatMap(r=>r.subjects))],'All subjects')}function tabs(){ $('grades').replaceChildren(...S.map((_,i)=>b(i===0?'Kinder':'Grade '+i,i===g,()=>{g=i;section=S[g][0];tabs();filters();render()})));$('sections').replaceChildren(...S[g].map(v=>b(v,v===section,()=>{section=v;tabs();filters();render()})))}function el(tag,txt,cls){let x=document.createElement(tag);if(txt)x.textContent=txt;if(cls)x.className=cls;return x}function render(){let a=relevant().filter(r=>(!$('term').value||r.term===$('term').value)&&(!$('subject').value||r.subjects.includes($('subject').value)));$('heading').textContent=section;$('count').textContent=a.length+' available resource'+(a.length===1?'':'s');let list=$('cards');list.replaceChildren();if(!a.length){let x=el('div','','empty');x.append(el('h3','No published activities yet'),el('p','Your teacher will provide activities when available.','muted'));list.append(x);return}for(let r of a){let x=el('article','','card');x.append(el('div',r.sections.length?'Section resource':'Shared grade resource','eyebrow'),el('h3',r.title),el('p',r.detail,'muted'));let c=el('div','','chips');r.subjects.forEach(v=>c.append(el('span',v,'chip')));x.append(c);let link=el('a','Open learning activities ↗','linkbtn');link.href=r.path;link.target='_blank';link.rel='noopener';x.append(link);list.append(x)}}$('term').onchange=render;$('subject').onchange=render;tabs();filters();render();
+</script></body></html>
